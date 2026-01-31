@@ -1,0 +1,59 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697d7befd36f070193f5cc42",
+  "agent_purpose": "research",
+  "description": "Returns customer support responses with answer, sources, confidence score, and follow-up suggestions from website knowledge base",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but there is no information available in the knowledge base regarding how to reset your password. Please refer to the official website or contact customer support for further assistance.",
+      "sources": [],
+      "confidence": 0.4,
+      "follow_up_suggestions": [
+        "Ask about account security tips",
+        "Inquire about steps to recover a locked account"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-07-07T00:22:13Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-31T03:50:50.693880",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but there is no information available in the knowledge base regarding how to reset your password. Please refer to the official website or contact customer support for further assistance.",
+      "sources": [],
+      "confidence": 0.4,
+      "follow_up_suggestions": [
+        "Ask about account security tips",
+        "Inquire about steps to recover a locked account"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-07-07T00:22:13Z"
+    }
+  },
+  "test_passed": true
+}
